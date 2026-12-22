@@ -1,0 +1,23 @@
+Stacks and queues
+A stack removes the most recently added element first. This is last in, first out (LIFO). Push adds an element and pop removes it. Undo history often uses a stack. A queue follows first in, first out (FIFO). Enqueue adds at the back and dequeue removes from the front. Both are useful in graph traversal.
+---
+Binary search
+Binary search needs sorted data. Compare the target with the middle element, then discard the half that cannot contain the target. Each comparison roughly halves the remaining search space, so the worst case takes O(log n) comparisons. For a sorted array with duplicates, continue searching left after finding a match to locate the first occurrence.
+---
+Hash tables
+A hash function maps a key to a bucket. A collision occurs when two keys map to the same bucket. Separate chaining stores multiple entries per bucket. Open addressing probes other positions instead. The load factor is the number of entries divided by the number of buckets. Resizing reduces the load factor and can reduce collisions.
+---
+Breadth-first search
+Breadth-first search (BFS) explores a graph one level at a time. A FIFO queue stores the frontier. Mark a vertex visited when adding it to the queue so it is not enqueued twice. BFS finds shortest paths by edge count in an unweighted graph. Store the parent of each discovered vertex to reconstruct a path.
+---
+Depth-first search
+Depth-first search (DFS) explores one branch of a graph before backtracking. It uses a stack, either explicitly or through recursive calls. A visited set avoids repeated exploration. To detect a directed cycle, track vertices on the active recursion path. An edge back to an active vertex indicates a cycle.
+---
+Heaps and scheduling
+In a binary min heap the root holds the smallest key. A priority queue can use a heap to retrieve the minimum in constant time without removing it. Insertion bubbles the new item up. Removing the minimum moves the last item to the root and then sifts it down. Both updates take O(log n) time.
+---
+Dynamic programming
+Dynamic programming reuses solutions to overlapping subproblems. Memoization caches answers during top-down recursion. Tabulation fills a table bottom-up in dependency order. For Fibonacci numbers, retaining only the last two values reduces auxiliary space to O(1). Start by defining a state, a base case and a recurrence.
+---
+Merge sort
+Merge sort divides an array into halves, sorts both recursively, and combines the sorted halves. A stable merge takes the left item first on ties, preserving the original order of equal keys. A typical array implementation takes O(n log n) time and uses O(n) auxiliary space. Unlike binary search, the input need not be sorted.

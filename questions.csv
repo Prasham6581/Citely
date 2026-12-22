@@ -1,0 +1,31 @@
+question,page
+What does LIFO mean?,1
+How does undo history work?,1
+Which operation removes from the front?,1
+Why does binary search need sorted data?,2
+How do I find the first occurrence with duplicates?,2
+What halves the remaining search space?,2
+What is a hash collision?,3
+How is load factor calculated?,3
+What is separate chaining?,3
+Which graph traversal uses a queue?,4
+How does BFS find shortest paths?,4
+When should a vertex be marked visited in BFS?,4
+What is the purpose of backtracking in DFS?,5
+How do I detect a directed cycle?,5
+Which traversal uses a stack and recursion?,5
+Where is the smallest key in a min heap?,6
+What does a priority queue retrieve?,6
+What happens after removing the minimum?,6
+How does memoization work?,7
+What are overlapping subproblems?,7
+How can Fibonacci use constant auxiliary space?,7
+Why is merge sort stable?,8
+How does merge sort handle ties?,8
+What is the time complexity of merge sort?,8
+What is the difference between memoization and tabulation?,7
+How does gradient descent work?,0
+What is the capital of Vermont?,0
+How do I train a neural network?,0
+What is a red black tree?,0
+Where is the exam room?,0

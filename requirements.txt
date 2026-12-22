@@ -1,0 +1,2 @@
+# Optional, for text-based PDFs. Tested with pypdf 6.21.4.
+pypdf>=6.0,<7

@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Citely · Search your notes</title><link rel="stylesheet" href="/style.css"><script src="/ui.js" defer></script></head>
+<body>
+<header><div><div class="brand"><b>“</b> Citely</div><small>Study search &nbsp; / &nbsp; Local session</small></div></header>
+<main>
+<div class="hero"><div class="kicker">Note finder</div>
+<h1>Find the passage you need.</h1>
+<p>Search lecture notes by keyword or question. Check the exact wording and open the full page for context.</p></div>
+<div data-error role="alert"></div>
+<div class="layout">
+<aside><section>
+<h2>Your notes</h2>
+<div id="current"><strong id="doc">Loading…</strong><small id="pages"></small></div>
+<label>Open a PDF or TXT file<input id="file" type="file" accept=".pdf,.txt"></label>
+<p class="hint">PDFs need the optional pypdf package and selectable text.</p>
+<form id="source"><label>Or paste notes<textarea id="paste" placeholder="Separate pages with --- on its own line." required></textarea></label>
+<button>Use pasted notes</button></form>
+<button class="secondary" id="sample">Reload sample notes</button>
+</section></aside>
+<div>
+<section><form id="search"><input aria-label="Search question" id="query" maxlength="250" required placeholder="What is a hash collision?"><button>Search →</button></form>
+<div id="examples"></div></section>
+<div id="status" aria-live="polite" class="hint"></div><div id="results"></div>
+</div></div>
+<footer>Notes stay on this computer. Refresh to clear the session. Search can miss synonyms and return irrelevant passages.</footer>
+</main></body></html>
