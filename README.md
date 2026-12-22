@@ -2,11 +2,15 @@
 
 Search lecture notes for relevant passages and inspect the original page. Citely ranks text locally with BM25, a keyword ranking algorithm. It returns excerpts with normalized whitespace, matched terms and page numbers. It does not generate answers. No model key or cloud account is needed.
 
+![Citely showing the best matching page for "What is a hash collision?"](screenshot.png)
+
 ## Start on a Mac
 
-Unzip the folder. In VS Code choose **File → Open Folder**, select the folder containing this README, then **Terminal → New Terminal**. Run these commands one at a time with Python 3.9 or later. Sample notes, pasted notes and text files need no packages.
+Open a terminal and run these commands one at a time with Python 3.9 or later. Sample notes, pasted notes and text files need no packages.
 
 ```sh
+git clone https://github.com/Prasham6581/Citely.git
+cd Citely
 python3 demo.py
 python3 demo.py "What is a hash collision?"
 python3 -m unittest -v
